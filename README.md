@@ -91,7 +91,8 @@ Suggest additional edge-case tests for invalid CSV values, duplicate records, mi
 
 
 Errors encountered and how they were resolved
-<img width="937" height="547" alt="image" src="https://github.com/user-attachments/assets/4c4a18c8-aa5e-45d5-a79e-d1dd53508a9a" />
+<img width="943" height="545" alt="image" src="https://github.com/user-attachments/assets/5f1087db-925c-4fca-a49b-3fb858b8dbab" />
+
 
 
 What I learned from AI-assisted debugging
